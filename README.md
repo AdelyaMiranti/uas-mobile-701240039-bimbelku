@@ -1,21 +1,29 @@
-# bimbelku
+# BimbelKu
 
 Aplikasi BimbelKu untuk mengelola jadwal bimbel.
-Fitur: Tambah jadwal, Edit jadwal, Hapus jadwal, dan Filter berdasarkan hari.
-Dibuat dengan Flutter.
-cara jalanin: flutter run
-dibuat oleh: Adelya Miranti
+Aplikasi ini membantu siswa dan pengajar mencatat jadwal bimbel agar tidak terlewat dan lebih teratur.
 
-## Getting Started
+## Identitas
+- Nama: Adelya Miranti
+- NIM: 701240039
+- Kelas: 5B Sistem Informasi
+- Mata Kuliah: Pemrograman Mobile
 
-This project is a starting point for a Flutter application.
+## Fitur
+- Tambah jadwal bimbel
+- Lihat daftar jadwal bimbel
+- Edit jadwal bimbel
+- Hapus jadwal bimbel dengan dialog konfirmasi
+- Filter jadwal berdasarkan hari
+- Form input dengan validasi
+- Tampilan loading, data kosong, dan error
 
-A few resources to get you started if this is your first Flutter project:
+## Teknologi
+- Flutter 3.x dan Dart 3.x
+- Material 3
+- Provider untuk state management
+- SQLite untuk penyimpanan data permanen
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Menjalankan
+1. Clone repositori ini
+2. Jalankan perintah:

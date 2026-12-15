@@ -37,7 +37,7 @@ class _ListScreenState extends State<ListScreen> {
           Expanded(child: Container(padding: const EdgeInsets.all(16), decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(12)), child: hariDipilih == 'Minggu'
             ? const Center(child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [Text('🏖️', style: TextStyle(fontSize: 50)), SizedBox(height: 10), Text('Hari Minggu Libur!', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)), Text('Tidak ada jadwal bimbel')]))
             : data.isEmpty ? const Center(child: Text('Belum ada jadwal'))
-            : ListView.separated(itemCount: data.length, separatorBuilder: (_, __) => const SizedBox(height: 24), itemBuilder: (_, i) {
+            : ListView.separated(itemCount: data.length, separatorBuilder: (_, _) => const SizedBox(height: 24), itemBuilder: (_, i) {
                 final j = data[i];
                 return GestureDetector(onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => DetailScreen(jadwal: j))), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text('${i + 1}.  ${j.hari} • ${j.jamMulai}'),
