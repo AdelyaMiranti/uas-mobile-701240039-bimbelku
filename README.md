@@ -34,8 +34,8 @@ flutter pub get
 flutter run
 
 ## Screenshot Aplikasi
-1. ![Beranda](1.jpeg)
-2. ![Daftar semua jadwal](2.jpeg)
-3. ![Tambah jadwal](3.jpeg)
-4. ![Profil](4.jpeg)
-5. ![Detail jadwal](5.jpeg)
+1. ![Beranda](screenshots/1.jpeg)
+2. ![Daftar semua jadwal](screenshots/2.jpeg)
+3. ![Tambah jadwal](screenshots/3.jpeg)
+4. ![Profil](screenshots/4.jpeg)
+5. ![Detail jadwal](screenshots/5.jpeg)
