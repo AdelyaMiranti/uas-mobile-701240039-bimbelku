@@ -1,5 +1,6 @@
 # BimbelKu
-
+## Download APK
+[Download BimbelKu v1.0.0](https://github.com/AdelyaMiranti/uas-mobile-701240039-bimbelku/releases/tag/v1.0.0)
 Aplikasi BimbelKu untuk mengelola jadwal bimbel.
 Aplikasi ini membantu siswa dan pengajar mencatat jadwal bimbel agar tidak terlewat dan lebih teratur.
 
