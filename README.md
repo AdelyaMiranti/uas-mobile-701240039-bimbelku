@@ -25,9 +25,10 @@ Aplikasi ini membantu siswa dan pengajar mencatat jadwal bimbel agar tidak terle
 - SQLite untuk penyimpanan data permanen
 
 ## Cara Menjalankan
-1. Clone repositori ini
+1. 1. Clone repositori ini
+git clone https://github.com/AdelyaMiranti/uas-mobile-701240039-bimbelku.git
 2. Jalankan perintah:
-3. cd bimbelku
+cd bimbelku
 flutter pub get
 flutter run
 
