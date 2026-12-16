@@ -12,6 +12,48 @@ class _ProfileScreenState extends State<ProfileScreen> {
   String telepon = '0812-3456-7890';
   String kelas = 'Kelas 12 - IPA';
 
+  // Avatar yang dipilih, 0 = default
+  int avatarIndex = 0;
+
+  final List<Map<String, dynamic>> avatars = [
+    {'icon': Icons.person, 'color': Color(0xFF5A00D6)},
+    {'icon': Icons.face, 'color': Colors.orange},
+    {'icon': Icons.pets, 'color': Colors.teal},
+    {'icon': Icons.sports_esports, 'color': Colors.pink},
+    {'icon': Icons.school, 'color': Colors.blue},
+    {'icon': Icons.star, 'color': Colors.amber},
+  ];
+
+  void pilihAvatar() {
+    showDialog(
+      context: context,
+      builder: (_) => AlertDialog(
+        title: const Text('Pilih Foto Profil'),
+        content: Wrap(
+          spacing: 12,
+          runSpacing: 12,
+          children: List.generate(avatars.length, (i) {
+            return GestureDetector(
+              onTap: () {
+                setState(() => avatarIndex = i);
+                Navigator.pop(context);
+                ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Foto profil berhasil diubah!')));
+              },
+              child: CircleAvatar(
+                radius: 30,
+                backgroundColor: avatars[i]['color'],
+                child: Icon(avatars[i]['icon'], size: 30, color: Colors.white),
+              ),
+            );
+          }),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context), child: const Text('Batal')),
+        ],
+      ),
+    );
+  }
+
   void editProfil() {
     final namaC = TextEditingController(text: nama);
     final emailC = TextEditingController(text: email);
@@ -71,7 +113,27 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
             ),
             const SizedBox(height: 20),
-            const CircleAvatar(radius: 50, backgroundColor: Color(0xFF5A00D6), child: Icon(Icons.person, size: 60, color: Colors.white)),
+            Stack(
+              children: [
+                CircleAvatar(
+                  radius: 50,
+                  backgroundColor: avatars[avatarIndex]['color'],
+                  child: Icon(avatars[avatarIndex]['icon'], size: 60, color: Colors.white),
+                ),
+                Positioned(
+                  bottom: 0,
+                  right: 0,
+                  child: GestureDetector(
+                    onTap: pilihAvatar,
+                    child: Container(
+                      padding: const EdgeInsets.all(6),
+                      decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle),
+                      child: const Icon(Icons.camera_alt, size: 20, color: Color(0xFF5A00D6)),
+                    ),
+                  ),
+                ),
+              ],
+            ),
             const SizedBox(height: 12),
             Text(nama, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
             const Text('Pelajar BimbelKu', style: TextStyle(color: Colors.black54)),
