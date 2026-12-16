@@ -27,3 +27,13 @@ Aplikasi ini membantu siswa dan pengajar mencatat jadwal bimbel agar tidak terle
 ## Cara Menjalankan
 1. Clone repositori ini
 2. Jalankan perintah:
+3. cd bimbelku
+flutter pub get
+flutter run
+
+## Screenshot Aplikasi
+1. ![Beranda](1.jpeg)
+2. ![Daftar semua jadwal](2.jpeg)
+3. ![Tambah jadwal](3.jpeg)
+4. ![Profil](4.jpeg)
+5. ![Detail jadwal](5.jpeg)
